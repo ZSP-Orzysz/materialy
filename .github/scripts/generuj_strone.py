@@ -85,7 +85,7 @@ def main():
                 else ""
             )
             bloki.append(
-                f'    <details open><summary>{html.escape(ladna_nazwa(dz))}{licznik}</summary>{opis_html}{lista_html}\n    </details>'
+                f'    <details><summary>{html.escape(ladna_nazwa(dz))}{licznik}</summary>{opis_html}{lista_html}\n    </details>'
             )
 
         if not bloki:
