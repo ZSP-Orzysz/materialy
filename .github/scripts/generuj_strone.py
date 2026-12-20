@@ -3,6 +3,9 @@ import re
 import html
 
 KLASY = [
+    ("klasa-1", "Klasa 1"),
+    ("klasa-2", "Klasa 2"),
+    ("klasa-3", "Klasa 3"),
     ("klasa-4", "Klasa 4"),
     ("klasa-5", "Klasa 5"),
     ("klasa-6", "Klasa 6"),
